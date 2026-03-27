@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi I'm Ayan there  👋
 
-<!--
-**ayanayaz-webdev/ayanayaz-webdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me:
+💻 Front-End Developer skilled in HTML, CSS, and JavaScript
+🚀 I build responsive and modern websites
+📚 Currently improving my JavaScript and working on real projects
+🎯 Focused on clean code and practical development
 
-Here are some ideas to get you started:
+🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 What I Build:
+✨ Responsive Landing Pages
+✨ Portfolio Websites
+✨ Interactive Web Components
+✨ Clean and Structured Layouts
+
+📊 GitHub Stats:
+🌐 Connect With Me
+⚡ Current Focus
+
+🚀 Building real-world projects
+📈 Improving problem-solving in JavaScript
+💡 Learning by creating practical websites
